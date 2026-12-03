@@ -35,3 +35,10 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 TARGET_HAS_UDFPS := true
 #Aperture Cam
 TARGET_BUILD_APERTURE_CAMERA := false
+
+# Rendering Optimizations
+SURFACE_FLINGER_BOOST := true
+
+# SurfaceFlinger Refresh Rates
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
