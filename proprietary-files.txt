@@ -1088,6 +1088,12 @@ odm/firmware/fastchg/bms_heating_config.txt
 odm/firmware/fastchg/charging_thermal_config_default.txt
 odm/firmware/fastchg/smart_chg_config_table.txt
 
+# ConsumerIR (not from the CE3 dump, pinned from CrDroid's gitlab ConsumerIR)
+product/app/ConsumerIRApp/ConsumerIRApp.apk;PRESIGNED|f0ad052492cabdf7d8b2e48c44e0a419a4cdf709
+product/etc/asl/com.oplus.consumerIRApp-safetyLabel.xml|b9ae15835715f9c1503c59d63ad78eaffd0c80ad
+product/etc/sysconfig/oplus-hiddenapi-package-allowlist.xml|45f31f3d3982c5be6df4a4ec64302c09519c944a
+product/etc/sysconfig/preinstalled-packages-platform-oplus-product.xml|1c51b1083e4b4dad667f246eaf67f615bad50249
+
 # Display calibration data
 vendor/etc/ltm_config_AA254_p_3_A0004_dsc_cmd_mode_panel.xml
 vendor/etc/qdcm_calib_data_AA254_p_3_A0004_dsc_cmd_mode_panel.xml

@@ -74,7 +74,8 @@ PRODUCT_PACKAGES += \
     OPlusFrameworksResTarget \
     OPlusSettingsProviderResTarget \
     OPlusSettingsResTarget \
-    OPlusSystemUIResTarget
+    OPlusSystemUIResTarget \
+    ConsumerIRAppTarget
 
 # Sensors
 PRODUCT_PACKAGES += \
