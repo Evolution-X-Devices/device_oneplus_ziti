@@ -1,0 +1,51 @@
+[
+  {
+    "repository": "anchalsehrawat/evox_hardware_oplus",
+    "target_path": "hardware/oplus",
+    "remote": "github-non-los",
+    "branch": "cnb-ziti"
+  },
+  {
+    "repository": "anchalsehrawat/android_device_oneplus_sm8350-common",
+    "target_path": "device/oneplus/sm8350-common",
+    "remote": "github-non-los",
+    "branch": "evox-17"
+  },
+  {
+    "repository": "anchalsehrawat/android_kernel_oneplus_sm8350",
+    "target_path": "kernel/oneplus/sm8350",
+    "remote": "github-non-los",
+    "branch": "evox-17"
+  },
+  {
+    "repository": "ziti-resources/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "remote": "github-non-los",
+    "branch": "17"
+  },
+  {
+    "repository": "vendor_oneplus_ziti",
+    "target_path": "vendor/oneplus/ziti"
+  },
+  {
+    "repository": "anchalsehrawat/proprietary_vendor_oneplus_sm8350-common",
+    "target_path": "vendor/oneplus/sm8350-common",
+    "remote": "gitlab",
+    "branch": "evox-17"
+  },
+  {
+    "repository": "anchalsehrawat/proprietary_vendor_oplus_camera",
+    "target_path": "vendor/oplus/camera",
+    "remote": "gitlab"
+  },
+  {
+    "repository": "LineageOS/android_hardware_oneplus",
+    "target_path": "hardware/oneplus",
+    "remote": "github-non-los"
+  },
+  {
+    "repository": "LineageOS/android_hardware_pixelworks_interfaces",
+    "target_path": "hardware/pixelworks/interfaces",
+    "remote": "github-non-los"
+  }
+]
